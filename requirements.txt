@@ -1,0 +1,36 @@
+
+# Data Analysis
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+
+# Model Saving
+joblib
+
+# Backend - FastAPI
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Experiment Tracking
+mlflow
+
+# Testing
+pytest
+httpx
