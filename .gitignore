@@ -12,6 +12,8 @@ env/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
+.vscode/
+*.pyc
 
 # Environment Variables
 .env
@@ -25,13 +27,15 @@ env/
 .DS_Store
 Thumbs.db
 
-# Data Files
-data/raw/*
-data/processed/*
+mlruns/
+mlartifacts/
 
-# Model Files
-models/*.pkl
-models/*.joblib
+# Data Files
+data/raw/**/*.csv
+data/processed/*.csv
+!data/processed/cleaning_report.json
+!data/processed/feature_catalog.csv
+
 
 # Testing
 .pytest_cache/
