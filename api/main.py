@@ -1,5 +1,7 @@
-
 from fastapi import FastAPI
+
+from .model_service import get_fraud_model
+from .schemas import FraudPrediction, FraudRequest
 
 app = FastAPI(
     title="Smart FinTech API",
@@ -19,3 +21,17 @@ def health_check():
     return {
         "status": "Healthy"
     }
+
+
+@app.post("/predict/fraud", response_model=FraudPrediction)
+def predict_fraud(payload: FraudRequest) -> FraudPrediction:
+    model = get_fraud_model()
+    probability = model.score(payload.model_dump())
+    is_fraud = probability >= model.threshold
+
+    return FraudPrediction(
+        fraud_probability=probability,
+        threshold=model.threshold,
+        is_fraud=is_fraud,
+        label="Fraud" if is_fraud else "Normal",
+    )
