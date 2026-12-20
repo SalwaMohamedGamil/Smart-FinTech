@@ -29,7 +29,7 @@ Thumbs.db
 
 mlruns/
 mlartifacts/
-
+Reports/
 # Data Files
 data/raw/**/*.csv
 data/processed/*.csv
