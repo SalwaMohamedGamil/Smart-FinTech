@@ -16,7 +16,6 @@ an integrated FinTech platform for:
 - Scikit-learn
 - FastAPI
 - Streamlit
-- Power BI
 - Git & GitHub
 
 ## Machine Learning Algorithms
