@@ -11,6 +11,13 @@ plotly
 # Machine Learning
 scikit-learn
 imbalanced-learn
+scipy
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost
+
+# Explainability
+shap
 
 # Model Saving
 joblib

@@ -1,0 +1,14 @@
+,value,95% CI low,95% CI high
+ROC-AUC,0.951,0.9437,0.958
+Gini,0.9021,,
+PR-AUC,0.9117,0.8994,0.9221
+KS,0.7726,0.7532,0.7957
+Brier,0.0492,0.0451,0.0538
+LogLoss,0.1788,,
+ECE,0.0096,,
+Precision @thr,0.7606,,
+Recall @thr,0.8357,,
+F1 @thr,0.7964,,
+Approval rate @thr,0.7597,,
+Expected cost @thr,1538.0,,
+Expected cost @F1-thr,1786.0,,

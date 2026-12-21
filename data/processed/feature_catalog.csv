@@ -1,0 +1,10 @@
+feature,definition,type,used_by
+age_group,binned person_age (+Missing),categorical,linear / scorecard
+employment_group,binned person_emp_length (+Missing),categorical,linear / scorecard
+interest_rate_group,binned loan_int_rate (+Missing),categorical,linear / scorecard
+credit_history_group,binned cb_person_cred_hist_length,categorical,linear / scorecard
+financial_burden,loan_percent_income x loan_int_rate,numeric,all models
+credit_hist_to_age,cb_person_cred_hist_length / person_age,numeric,all models
+emp_length_to_age,person_emp_length / person_age,numeric,all models
+loan_grade_ordinal,A=1 ... G=7,numeric,all models
+prior_default_flag,cb_person_default_on_file == 'Y',binary,all models
