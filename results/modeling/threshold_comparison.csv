@@ -1,0 +1,4 @@
+,precision,recall,f1,approval_rate,bad_rate_among_approved,expected_cost
+F1-optimal (0.395),0.9489,0.7498,0.8377,0.8272,0.0662,7324.0
+cost-optimal (0.165),0.7436,0.8358,0.787,0.7542,0.0476,6289.0
+theory c_FP/(c_FP+c_FN) (0.167),0.7436,0.8358,0.787,0.7542,0.0476,6289.0
