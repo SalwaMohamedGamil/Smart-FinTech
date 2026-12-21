@@ -39,6 +39,31 @@ CREDIT_MODEL_CARD_PATH = BASE_DIR / "models" / "model_card.json"
 
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 
+import sys as _sys
+import threading as _threading
+import time as _time
+
+if str(BASE_DIR) not in _sys.path:
+    _sys.path.insert(0, str(BASE_DIR))
+
+@st.cache_resource
+def _start_local_api():
+    import uvicorn
+    from api.main import app as _fastapi_app
+
+    server = uvicorn.Server(
+        uvicorn.Config(_fastapi_app, host="127.0.0.1", port=8000, log_level="warning")
+    )
+    _threading.Thread(target=server.run, daemon=True).start()
+
+    for _ in range(60):
+        if server.started:
+            break
+        _time.sleep(0.25)
+
+    return server
+
+_start_local_api()
 
 # =========================================================
 # CUSTOM DESIGN
