@@ -1,43 +1,14 @@
-
-# Data Analysis
-pandas
-numpy
-
-# Data Visualization
-matplotlib
-seaborn
+streamlit
 plotly
-
-# Machine Learning
-scikit-learn
-imbalanced-learn
-scipy
-xgboost==3.4.1
-lightgbm==4.7.0
-catboost
-
-# Explainability
-shap
-
-# Model Saving
-joblib
-
-# Backend - FastAPI
+requests
 fastapi
 uvicorn[standard]
 pydantic
-
-# Frontend
-streamlit
-requests
-
-# Jupyter Notebook
-jupyter
-ipykernel
-
-# Experiment Tracking
-mlflow
-
-# Testing
-pytest
-httpx
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+lightgbm==4.7.0
+xgboost==3.4.1
