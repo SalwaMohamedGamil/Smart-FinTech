@@ -1,0 +1,3 @@
+,ROC-AUC,Gini,PR-AUC,KS,Brier,LogLoss,ECE
+With underwriting variables (portfolio re-scoring),0.9471,0.8942,0.9048,0.7586,0.0521,0.1916,0.0183
+Without grade / interest rate (new-application scoring),0.9028,0.8056,0.8174,0.6333,0.0827,0.2779,0.0185

@@ -1,0 +1,4 @@
+data/fraud_detection/raw/creditcard.csv filter=lfs diff=lfs merge=lfs -text
+data/credit_risk/raw/credit_risk_dataset.csv filter=lfs diff=lfs merge=lfs -text
+notebooks/credit_card/model_artifacts/*.joblib filter=lfs diff=lfs merge=lfs -text
+models/*.joblib filter=lfs diff=lfs merge=lfs -text

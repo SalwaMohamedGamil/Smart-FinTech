@@ -1,0 +1,1 @@
+INFO:     127.0.0.1:29716 - "POST /predict/credit-risk HTTP/1.1" 500 Internal Server Error
