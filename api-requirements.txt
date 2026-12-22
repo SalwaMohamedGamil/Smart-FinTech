@@ -1,0 +1,10 @@
+fastapi
+uvicorn==0.34.0
+joblib
+pandas
+numpy
+scipy
+scikit-learn==1.10.0
+imbalanced-learn==0.14.2
+lightgbm==4.7.0
+xgboost-cpu==3.2.0

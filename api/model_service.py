@@ -29,8 +29,11 @@ CREDIT_MODEL_PATH = BASE_DIR / "models" / "credit_risk_model.joblib"
 
 SRC_DIR = BASE_DIR / "src"
 
-if str(BASE_DIR) not in sys.path:
-    sys.path.insert(0, str(BASE_DIR))
+# Add project root and src folder to Python import paths.
+for directory in (BASE_DIR, SRC_DIR):
+    directory_str = str(directory)
+    if directory_str not in sys.path:
+        sys.path.insert(0, directory_str)
 
 
 # =========================================================
